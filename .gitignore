@@ -7,3 +7,7 @@ venv/
 *.mp3
 *.jpg
 *.png
+
+exports/
+*.csv
+!sample-data/attendance_sample.csv
